@@ -1,0 +1,37 @@
+area,service_name,total_revenue,service_rank
+Clifton,Electricity Bill,371310,1
+Clifton,Home Tutor (Math),318150,2
+Clifton,Coding Class,209630,3
+DHA,Electricity Bill,428380,1
+DHA,Deep Cleaning,204240,2
+DHA,Home Tutor (Math),199010,3
+FB Area,Home Tutor (Math),353240,1
+FB Area,Electricity Bill,282040,2
+FB Area,Coding Class,274760,3
+Gulistan-e-Johar,Electricity Bill,410440,1
+Gulistan-e-Johar,Home Tutor (Math),340530,2
+Gulistan-e-Johar,Deep Cleaning,325070,3
+Gulshan-e-Iqbal,Electricity Bill,284850,1
+Gulshan-e-Iqbal,Home Tutor (Math),241080,2
+Gulshan-e-Iqbal,Deep Cleaning,238410,3
+Korangi,Electricity Bill,463100,1
+Korangi,Home Tutor (Math),361250,2
+Korangi,Deep Cleaning,308370,3
+Lyari,Home Tutor (Math),353700,1
+Lyari,Electricity Bill,296080,2
+Lyari,Coding Class,223550,3
+Malir,Electricity Bill,408420,1
+Malir,Coding Class,226970,2
+Malir,Home Tutor (Math),221960,3
+Nazimabad,Electricity Bill,378340,1
+Nazimabad,Home Tutor (Math),247250,2
+Nazimabad,Coding Class,236770,3
+North Nazimabad,Electricity Bill,531550,1
+North Nazimabad,Home Tutor (Math),285820,2
+North Nazimabad,Coding Class,186440,3
+PECHS,Electricity Bill,413630,1
+PECHS,Home Tutor (Math),318110,2
+PECHS,Coding Class,196100,3
+Saddar,Electricity Bill,487140,1
+Saddar,Home Tutor (Math),264540,2
+Saddar,Coding Class,245510,3
